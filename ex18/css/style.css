@@ -1,0 +1,106 @@
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  padding: 28px 16px 40px;
+  background: #fdf6ec;
+  color: #1f2937;
+  font-family: Georgia, "Times New Roman", serif;
+}
+
+.trang {
+  max-width: 880px;
+  margin: 0 auto;
+}
+
+/* Tiêu đề chính 2 dòng */
+h1 {
+  margin: 0;
+  color: #E65100;
+  font-size: 30px;
+  font-weight: 700;
+  line-height: 1.25;
+  text-align: left;
+}
+
+h1 span {
+  display: block;
+  font-size: 0.6em;
+  font-weight: 400;
+}
+
+/* Khung bài báo: 2 cột tỉ lệ 2fr : 1fr */
+.cot-bai {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 24px;
+  margin-top: 14px;
+  align-items: start;
+}
+
+.cot-bai p {
+  margin: 0 0 14px;
+  font-size: 15px;
+  line-height: 1.7;
+  text-align: justify;
+  color: #222222;
+}
+
+/* Drop Cap chỉ áp dụng cho đoạn văn đầu tiên */
+.cot-bai p:first-of-type::first-letter {
+  color: #E65100;
+  font-size: 3rem;
+  font-weight: 700;
+  float: left;
+  line-height: 0.85;
+  padding-right: 6px;
+  padding-top: 2px;
+}
+
+.anh-minh-hoa {
+  margin: 0;
+}
+
+.anh-minh-hoa img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
+
+/* Hộp phụ "Hương vị miền Nam" */
+.hop-phu {
+  margin-top: 22px;
+  padding: 16px 22px 18px;
+  background: #f4fbf4;
+  border: 2px solid #2E7D32;
+  border-radius: 8px;
+}
+
+.hop-phu h2 {
+  margin: 0 0 10px;
+  color: #2E7D32;
+  font-size: 16px;
+  font-style: italic;
+}
+
+.hop-phu ul {
+  margin: 0;
+  padding-left: 20px;
+  columns: 2;
+  column-gap: 36px;
+}
+
+.hop-phu li {
+  margin-bottom: 7px;
+  font-size: 14px;
+  line-height: 1.45;
+  color: #222222;
+  break-inside: avoid;
+}
+
+@media (max-width: 640px) {
+  .cot-bai {
+    grid-template-columns: 1fr;
+  }
+}
