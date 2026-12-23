@@ -17,13 +17,19 @@
       : "Đây là giao diện ở chế độ SÁNG (đang bật).";
   };
 
-  const savedTheme = localStorage.getItem(STORAGE_KEY);
-  const initialDark = savedTheme === "dark";
-  applyTheme(initialDark);
+  try {
+    applyTheme(localStorage.getItem(STORAGE_KEY) === "dark");
+  } catch {
+    applyTheme(false);
+  }
 
   toggleBtn.addEventListener("click", () => {
     const nextDark = !document.body.classList.contains("toi");
     applyTheme(nextDark);
-    localStorage.setItem(STORAGE_KEY, nextDark ? "dark" : "light");
+    try {
+      localStorage.setItem(STORAGE_KEY, nextDark ? "dark" : "light");
+    } catch {
+      // Storage may be blocked. The switch still works for this page.
+    }
   });
 })();
