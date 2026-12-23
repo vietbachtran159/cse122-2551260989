@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Danh lam thắng cảnh | CSE122</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="bg-1 py-7">
+  <main class="container">
+    <h2 class="text-center fg-danger mb-7">Danh lam thắng cảnh</h2>
+    <div class="row g-7">
+      <div class="sm:col-6 lg:col-4">
+        <article class="card h-100 shadow-sm">
+          <img class="card-img-top" src="images/2-son-doong.jpg" alt="Hang Sơn Đoòng" width="400" height="175">
+          <div class="card-body">
+            <h5 class="card-title">Hang Sơn Đoòng</h5>
+            <p class="card-text fg-3">Hang động tự nhiên lớn nhất thế giới tại Quảng Bình.</p>
+            <button class="btn-solid theme-danger mt-auto w-100" data-bs-toggle="dialog" data-bs-target="#md"
+              data-title="Hang Sơn Đoòng" data-info="Ngày 1 tập huấn, ngày 2 khám phá cửa hang cùng hướng dẫn viên. Giá liên hệ đơn vị tổ chức." aria-label="Chi tiết Hang Sơn Đoòng">Chi tiết</button>
+          </div>
+        </article>
+      </div>
+      <div class="sm:col-6 lg:col-4">
+        <article class="card h-100 shadow-sm">
+          <img class="card-img-top" src="images/5-mekong.jpg" alt="Đồng bằng sông Cửu Long" width="400" height="175">
+          <div class="card-body">
+            <h5 class="card-title">Đồng bằng sông Cửu Long</h5>
+            <p class="card-text fg-3">Chợ nổi, miệt vườn trái cây và văn hóa sông nước miền Tây.</p>
+            <button class="btn-solid theme-danger mt-auto w-100" data-bs-toggle="dialog" data-bs-target="#md"
+              data-title="Đồng bằng sông Cửu Long" data-info="2 ngày 1 đêm, tham quan chợ nổi Cái Răng và vườn trái cây. Giá tham khảo 2.500.000đ/người." aria-label="Chi tiết Đồng bằng sông Cửu Long">Chi tiết</button>
+          </div>
+        </article>
+      </div>
+      <div class="sm:col-6 lg:col-4">
+        <article class="card h-100 shadow-sm">
+          <img class="card-img-top" src="images/6-phong-nha.jpg" alt="Động Phong Nha" width="400" height="175">
+          <div class="card-body">
+            <h5 class="card-title">Động Phong Nha</h5>
+            <p class="card-text fg-3">Hệ thống thạch nhũ kỳ ảo bên dòng sông Son xanh biếc.</p>
+            <button class="btn-solid theme-danger mt-auto w-100" data-bs-toggle="dialog" data-bs-target="#md"
+              data-title="Động Phong Nha" data-info="3 ngày 2 đêm, đi thuyền trên sông Son và khám phá động Phong Nha. Giá tham khảo 3.500.000đ/người." aria-label="Chi tiết Động Phong Nha">Chi tiết</button>
+          </div>
+        </article>
+      </div>
+    </div>
+    <div class="accordion theme-primary mt-7 shadow-sm" id="ac">
+      <details class="accordion-item" name="ac" open>
+        <summary class="accordion-header">Kinh nghiệm du lịch
+          <svg class="accordion-icon" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 5l6 6 6-6" fill="none" stroke="currentColor"/></svg>
+        </summary>
+        <div class="accordion-body">Nên đặt vé trước 2 tuần và chuẩn bị trang phục phù hợp theo mùa.</div>
+      </details>
+      <details class="accordion-item" name="ac">
+        <summary class="accordion-header">Chi phí dự kiến
+          <svg class="accordion-icon" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 5l6 6 6-6" fill="none" stroke="currentColor"/></svg>
+        </summary>
+        <div class="accordion-body">Chi phí trung bình từ 2.500.000đ đến 5.500.000đ/người.</div>
+      </details>
+    </div>
+    <dialog class="dialog" id="md" aria-labelledby="mdTitle">
+      <div class="dialog-header">
+        <h5 class="dialog-title" id="mdTitle"></h5>
+        <button class="btn-close" data-bs-dismiss="dialog" aria-label="Đóng"></button>
+      </div>
+      <div class="dialog-body" id="mdBody"></div>
+      <div class="dialog-footer">
+        <button class="btn-solid theme-secondary" data-bs-dismiss="dialog">Đóng</button>
+      </div>
+    </dialog>
+  </main>
+  <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script type="module" src="js/script.js"></script>
+</body>
+</html>
