@@ -3,7 +3,7 @@
 ## Description (Giới thiệu)
 
 Repository là bộ sưu tập bài tập thực hành môn CSE122 – Phát triển ứng dụng Web cơ bản.
-Mỗi bài nằm trong một thư mục riêng `exNN/` (từ `ex01` đến `ex23`, `ex25`) gồm HTML, CSS, JavaScript và hình ảnh
+Mỗi bài nằm trong một thư mục riêng `exNN/` (từ `ex01` đến `ex30`) gồm HTML, CSS, JavaScript và hình ảnh
 được tổ chức đúng quy chuẩn (`index.html`, `css/style.css`, `js/script.js`, `images/`).
 Nội dung bao quát: HTML5 ngữ nghĩa, biểu mẫu, JavaScript tương tác (đồng hồ số, máy tính bỏ túi, to-do list,
 kiểm tra dữ liệu biểu mẫu), CSS3 nâng cao (Grid Areas, Flexbox, hiệu ứng ảnh, SVG Filter) và giao diện responsive.
@@ -46,8 +46,24 @@ cse122-2551260989/
 │       ├── 4-fansipan.jpg
 │       ├── 5-mekong.jpg
 │       └── 6-phong-nha.jpg
-└── ex25/
+├── ex24/ … ex25/
+└── ex26/ … ex30/
 ```
+
+## Bài thực hành CSS và Bootstrap
+
+| Hướng dẫn chạy và kiểm tra | Nội dung |
+| --- | --- |
+| [22 · Chế độ Tối / Sáng](ex22/README.md) | Biến CSS điều khiển bảng màu sáng và tối. |
+| [23 · Thư viện ảnh — Hiệu ứng Hover](ex23/README.md) | Thư viện sáu danh thắng với chú thích gradient. |
+| [24 · Bảng giá khoá học](ex24/README.md) | Ba gói Starter, Pro và Team dùng Grid và Flexbox. |
+| [26 · Đăng ký Câu lạc bộ Lập trình Web](ex26/README.md) | Biểu mẫu đăng ký CLB và kiểm tra dữ liệu phía trình duyệt. |
+| [27 · Danh lam thắng cảnh](ex27/README.md) | Ba thẻ địa danh, hộp thoại dùng chung và hai câu hỏi thường gặp. |
+| [28 · Khám phá điểm đến](ex28/README.md) | Trình chiếu ba điểm đến và các tab giới thiệu, lịch trình, chi phí. |
+| [29 · Bảng kết quả học tập](ex29/README.md) | Bảng điểm năm sinh viên và thanh phân trang minh họa. |
+| [30 · Bảng điều khiển quản trị – CSE.TLU Admin](ex30/README.md) | Bảng quản trị với bốn thẻ thống kê và bốn chương. |
+
+Bài 25 đã có trong thư mục [ex25](ex25/). Các bài 26–30 dùng Bootstrap 6.0.0-alpha.2 qua CDN. Hãy chạy máy chủ HTTP cục bộ để trình duyệt nạp được JavaScript dạng module.
 
 ## Installation (Cài đặt)
 

@@ -7,7 +7,13 @@
     "start": "npx serve .",
     "serve:ex21": "npx serve ex21",
     "serve:ex22": "npx serve ex22",
-    "serve:ex23": "npx serve ex23"
+    "serve:ex23": "npx serve ex23",
+    "serve:ex24": "npx serve ex24",
+    "serve:ex26": "npx serve ex26",
+    "serve:ex27": "npx serve ex27",
+    "serve:ex28": "npx serve ex28",
+    "serve:ex29": "npx serve ex29",
+    "serve:ex30": "npx serve ex30"
   },
   "repository": {
     "type": "git",
