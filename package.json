@@ -1,0 +1,16 @@
+{
+  "name": "cse122-2551260989",
+  "version": "1.0.0",
+  "description": "Bài tập thực hành môn CSE122 – Phát triển ứng dụng Web cơ bản (HTML5, CSS3, JavaScript ES6+)",
+  "private": true,
+  "scripts": {
+    "start": "npx serve .",
+    "serve:ex21": "npx serve ex21"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/vietbachtran159/cse122-2551260989.git"
+  },
+  "author": "Trần Việt Bách (2551260989)",
+  "license": "MIT"
+}
