@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Bài 21: Bố cục cổng thông tin 4 vùng với CSS Grid Areas (banner, menu, main, qc), responsive một cột trên thiết bị di động.">
+  <title>Bài 21: Bố cục cổng thông tin 4 vùng với CSS Grid Areas</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23C62828'/%3E%3Ctext x='50%25' y='56%25' text-anchor='middle' font-family='Arial,sans-serif' font-weight='bold' font-size='26' fill='%23FFD54F'%3E%26lt;/%26gt;%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Chuyển đến nội dung chính</a>
+
+  <div class="portal-layout">
+    <header class="portal-banner">
+      <div class="banner-inner">
+        <img
+          class="banner-logo"
+          src="images/LogoTT.gif"
+          alt="Logo Trung tâm Tin học"
+          width="56"
+          height="56"
+          decoding="async"
+        >
+        <div class="banner-text">
+          <h1 class="banner-title">Hệ thống bài tập Lập trình Web</h1>
+          <p class="banner-subtitle">CSE122 — Bố cục cổng thông tin 4 vùng với CSS Grid Areas</p>
+        </div>
+      </div>
+    </header>
+
+    <nav class="portal-menu" aria-label="Danh mục bài tập">
+      <ul class="menu-list" id="menu-list">
+        <li class="menu-item">
+          <a class="menu-link is-active" href="#html" data-section="html" aria-current="page">Ngôn ngữ HTML</a>
+        </li>
+        <li class="menu-item">
+          <a class="menu-link" href="#javascript" data-section="javascript">Ngôn ngữ JavaScript</a>
+        </li>
+        <li class="menu-item">
+          <a class="menu-link" href="#js-objects" data-section="js-objects">Các đối tượng trong JavaScript</a>
+        </li>
+        <li class="menu-item">
+          <a class="menu-link" href="#modern-css" data-section="modern-css">CSS và bố cục hiện đại</a>
+        </li>
+      </ul>
+    </nav>
+
+    <main class="portal-main" id="main-content" tabindex="-1">
+      <article class="content-card" aria-live="polite">
+        <h2 class="section-title" id="section-title">Bài tập HTML cơ bản</h2>
+
+        <section class="topic-bar" aria-label="Danh sách bài tập trong chuyên mục">
+          <ul class="topic-list" id="topic-list">
+            <li><button type="button" class="topic-btn is-active" data-topic-index="0" aria-pressed="true">Đảo chuỗi</button></li>
+            <li><button type="button" class="topic-btn" data-topic-index="1" aria-pressed="false">Phân tích chuỗi</button></li>
+            <li><button type="button" class="topic-btn" data-topic-index="2" aria-pressed="false">Tìm và thay thế</button></li>
+          </ul>
+        </section>
+
+        <section class="demo-box" aria-labelledby="demo-heading">
+          <h3 class="demo-heading" id="demo-heading">Thiết kế trang web có nội dung như sau:</h3>
+          <div class="demo-preview" id="demo-preview">
+            <p class="demo-org">Trung Tâm Tin học – ĐH KHTN</p>
+            <p class="demo-message">Chào mừng các bạn đến với ngôn ngữ HTML</p>
+          </div>
+        </section>
+      </article>
+    </main>
+
+    <aside class="portal-ads" aria-label="Quảng cáo">
+      <figure class="ad-card">
+        <a class="ad-link" href="#modern-css" aria-label="Tìm hiểu khóa học HTML5 và CSS3 hiện đại">
+          <img
+            class="ad-image"
+            src="images/Qcao01.gif"
+            alt="Quảng cáo 1: Khóa học HTML5 và CSS3 hiện đại"
+            width="180"
+            height="130"
+            loading="lazy"
+            decoding="async"
+          >
+        </a>
+        <figcaption class="ad-caption">Khóa học HTML5 &amp; CSS3</figcaption>
+      </figure>
+
+      <figure class="ad-card">
+        <a class="ad-link" href="#javascript" aria-label="Xem tài liệu thực hành JavaScript ES6+">
+          <img
+            class="ad-image"
+            src="images/Qcao02.gif"
+            alt="Quảng cáo 2: Thực hành JavaScript ES6+ và DOM tương tác"
+            width="180"
+            height="130"
+            loading="lazy"
+            decoding="async"
+          >
+        </a>
+        <figcaption class="ad-caption">Thực hành JavaScript ES6+</figcaption>
+      </figure>
+    </aside>
+  </div>
+</body>
+</html>
