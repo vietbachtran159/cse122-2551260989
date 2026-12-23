@@ -3,12 +3,35 @@
 ## Description (Giới thiệu)
 
 Repository là bộ sưu tập bài tập thực hành môn CSE122 – Phát triển ứng dụng Web cơ bản.
-Mỗi bài nằm trong một thư mục riêng `exNN/` (từ `ex01` đến `ex20`) gồm HTML, CSS, JavaScript và hình ảnh
+Mỗi bài nằm trong một thư mục riêng `exNN/` (từ `ex01` đến `ex21`, `ex25`) gồm HTML, CSS, JavaScript và hình ảnh
 được tổ chức đúng quy chuẩn (`index.html`, `css/style.css`, `js/script.js`, `images/`).
 Nội dung bao quát: HTML5 ngữ nghĩa, biểu mẫu, JavaScript tương tác (đồng hồ số, máy tính bỏ túi, to-do list,
-kiểm tra dữ liệu biểu mẫu), CSS3 nâng cao (Grid, Flexbox, hiệu ứng ảnh, SVG Filter) và giao diện responsive.
+kiểm tra dữ liệu biểu mẫu), CSS3 nâng cao (Grid Areas, Flexbox, hiệu ứng ảnh, SVG Filter) và giao diện responsive.
 
-![Ảnh chụp màn hình kết quả](docs/screenshot.png)
+![Ảnh chụp màn hình kết quả Bài 21](docs/ex21-screenshot.png)
+
+## Cấu trúc thư mục
+
+```text
+cse122-2551260989/
+├── .gitignore
+├── package.json
+├── README.md
+├── docs/
+│   ├── screenshot.png
+│   └── ex21-screenshot.png
+├── ex01/ … ex20/
+├── ex21/
+│   ├── index.html
+│   ├── css/style.css
+│   ├── js/script.js
+│   └── images/
+│       ├── LogoTT.gif
+│       ├── Nen_banner.jpg
+│       ├── Qcao01.gif
+│       └── Qcao02.gif
+└── ex25/
+```
 
 ## Installation (Cài đặt)
 
@@ -38,6 +61,7 @@ Mở trực tiếp tệp `index.html` của từng bài, hoặc duyệt qua `htt
 - `ex17/index.html`: Kiểm tra dữ liệu biểu mẫu đăng ký bằng JavaScript.
 - `ex18`, `ex19`: Bài viết báo chí với Drop Cap, bố cục 2 cột và trang địa danh Mũi Né.
 - `ex20/index.html`: Phòng thí nghiệm hiệu ứng ảnh với 13 nút CSS3 Filter, Transform, SVG Filter `#song` và chữ ánh kim.
+- `ex21/index.html`: Cổng thông tin 4 vùng (`banner`, `menu`, `main`, `qc`) dựng bằng **CSS Grid Areas**, responsive 1 cột trên di động, dark mode và tương tác chuyển chuyên mục bằng JavaScript ES6+.
 
 ## Công nghệ sử dụng
 
