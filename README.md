@@ -3,7 +3,7 @@
 ## Description (Giới thiệu)
 
 Repository là bộ sưu tập bài tập thực hành môn CSE122 – Phát triển ứng dụng Web cơ bản.
-Mỗi bài nằm trong một thư mục riêng `exNN/` (từ `ex01` đến `ex21`, `ex25`) gồm HTML, CSS, JavaScript và hình ảnh
+Mỗi bài nằm trong một thư mục riêng `exNN/` (từ `ex01` đến `ex23`, `ex25`) gồm HTML, CSS, JavaScript và hình ảnh
 được tổ chức đúng quy chuẩn (`index.html`, `css/style.css`, `js/script.js`, `images/`).
 Nội dung bao quát: HTML5 ngữ nghĩa, biểu mẫu, JavaScript tương tác (đồng hồ số, máy tính bỏ túi, to-do list,
 kiểm tra dữ liệu biểu mẫu), CSS3 nâng cao (Grid Areas, Flexbox, hiệu ứng ảnh, SVG Filter) và giao diện responsive.
@@ -19,7 +19,9 @@ cse122-2551260989/
 ├── README.md
 ├── docs/
 │   ├── screenshot.png
-│   └── ex21-screenshot.png
+│   ├── ex21-screenshot.png
+│   ├── ex22-screenshot.png
+│   └── ex23-screenshot.png
 ├── ex01/ … ex20/
 ├── ex21/
 │   ├── index.html
@@ -30,6 +32,20 @@ cse122-2551260989/
 │       ├── Nen_banner.jpg
 │       ├── Qcao01.gif
 │       └── Qcao02.gif
+├── ex22/
+│   ├── index.html
+│   ├── css/style.css
+│   └── js/script.js
+├── ex23/
+│   ├── index.html
+│   ├── css/style.css
+│   └── images/
+│       ├── 1-vinh-ha-long.jpg
+│       ├── 2-son-doong.jpg
+│       ├── 3-thac-ban-gioc.jpg
+│       ├── 4-fansipan.jpg
+│       ├── 5-mekong.jpg
+│       └── 6-phong-nha.jpg
 └── ex25/
 ```
 
@@ -62,6 +78,14 @@ Mở trực tiếp tệp `index.html` của từng bài, hoặc duyệt qua `htt
 - `ex18`, `ex19`: Bài viết báo chí với Drop Cap, bố cục 2 cột và trang địa danh Mũi Né.
 - `ex20/index.html`: Phòng thí nghiệm hiệu ứng ảnh với 13 nút CSS3 Filter, Transform, SVG Filter `#song` và chữ ánh kim.
 - `ex21/index.html`: Cổng thông tin 4 vùng (`banner`, `menu`, `main`, `qc`) dựng bằng **CSS Grid Areas**, responsive 1 cột trên di động, dark mode và tương tác chuyển chuyên mục bằng JavaScript ES6+.
+- `ex22/index.html`: Chuyển đổi giao diện Sáng / Tối với biến CSS (`:root` / `body.toi`), nút gạt `.cong-gat` (`64px × 32px`), hiệu ứng `transition` mượt và lưu lựa chọn qua `localStorage`.
+- `ex23/index.html`: Thư viện ảnh 6 danh thắng Việt Nam dạng lưới 3 cột, cắt tràn khung (`overflow: hidden`), phóng to mượt khi rê chuột (`.o-anh:hover img`) và lớp phủ gradient đáy ảnh (`.lop-phu`).
+
+### Ảnh chụp màn hình Bài 22 & Bài 23
+
+![Ảnh chụp màn hình Bài 22](docs/ex22-screenshot.png)
+
+![Ảnh chụp màn hình Bài 23](docs/ex23-screenshot.png)
 
 ## Công nghệ sử dụng
 

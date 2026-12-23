@@ -5,7 +5,9 @@
   "private": true,
   "scripts": {
     "start": "npx serve .",
-    "serve:ex21": "npx serve ex21"
+    "serve:ex21": "npx serve ex21",
+    "serve:ex22": "npx serve ex22",
+    "serve:ex23": "npx serve ex23"
   },
   "repository": {
     "type": "git",
